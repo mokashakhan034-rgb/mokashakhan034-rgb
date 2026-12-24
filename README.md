@@ -1,45 +1,104 @@
-/*
- * readme.c
- * Profile of Muhammad Okasha
- *
- * Build:  gcc -Wall -Wextra -std=c99 -o readme readme.c
- * Run:    ./readme
- */
 
-#include <stdio.h>
+<!-- PROFILE README -->
 
-static void print_rule(void)
-{
-    printf("------------------------------------------------------------\n");
-}
+<h1 align="center">⚡ Muhammad Okasha</h1>
 
-static void print_section(const char *title)
-{
-    printf("\n%s\n", title);
-}
+<h3 align="center">
+  Computer Science Student | Aspiring Software Developer
+</h3>
 
-int main(void)
-{
-    print_rule();
-    printf("  Muhammad Okasha\n");
-    printf("  C programmer and Computer Science student\n");
-    print_rule();
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Learning+C+Programming;Exploring+Computer+Science;Building+My+Coding+Journey" />
+</p>
 
-    print_section("About");
-    printf("  Location:  Swabi, Khyber Pakhtunkhwa, Pakistan\n");
-    printf("  Language:  C\n");
+---
 
-    print_section("Education");
-    printf("  BCS, COMSATS University Islamabad, Abbottabad Campus\n");
-    printf("  College, PEF College, Peshawar\n");
-    printf("  School, Shahzad Children Academy, Swabi\n");
+## 👨‍💻 About Me
 
-    print_section("Contact");
-    printf("  GitHub:    github.com/mokashakhan034-rgb/mokashakhan034-rgb\n");
-    printf("  Email:     mokashakhan034@gmail.com\n");
-    printf("  Phone:     +92 324 7129852\n");
-    printf("  Instagram: @moka.shakhan034\n");
+```bash
+Name       : Muhammad Okasha
+Username   : muhammadokasha
+Role       : Computer Science Student
+Location   : Pakistan
+Focus      : C Programming & Computer Science
+Mindset    : Learn | Code | Improve | Repeat
+```
 
-    print_rule();
-    return 0;
-}
+- 🎓 Computer Science Student.
+- 💻 Currently learning **C Programming**.
+- 🧠 Interested in programming logic and problem-solving.
+- 🚀 Building projects to improve my practical skills.
+- 🌱 Always ready to learn new technologies.
+
+---
+
+## 🛠️ Tech Stack
+
+<p align="left">
+  <img src="https://img.shields.io/badge/C_Programming-00599C?style=for-the-badge&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/Computer_Science-111827?style=for-the-badge&logo=academia&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</p>
+
+---
+
+## 📚 Currently Learning
+
+- C Programming Fundamentals
+- Variables and Data Types
+- Conditional Statements and Loops
+- Functions and Recursion
+- Arrays and Pointers
+- Problem Solving
+
+---
+
+## 🎯 My Goals
+
+- Master programming fundamentals.
+- Develop strong problem-solving skills.
+- Build meaningful software projects.
+- Explore different areas of Computer Science.
+- Become a skilled Software Developer.
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=muhammadokasha&show_icons=true&theme=chartreuse-dark&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadokasha&layout=compact&theme=chartreuse-dark&hide_border=true" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=muhammadokasha&theme=chartreuse-dark&hide_border=true" />
+</p>
+
+---
+
+## 🐍 Contribution Activity
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+</p>
+
+---
+
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/muhammadokasha">
+    <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+---
+
+<h3 align="center">
+  💻 "First, solve the problem. Then, write the code."
+</h3>
+
+<p align="center">
+  <i>⚡ Keep Learning. Keep Building. Keep Growing.</i>
+</p>
