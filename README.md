@@ -80,11 +80,7 @@ I am building my programming portfolio step by step. As I complete projects, I w
 <div align="center">
 
 ```c
-while (learning) {
-    practice();
-    build_projects();
-    improve();
-}
+
 ```
 
 **"Every expert was once a beginner. Keep learning, keep coding."** ⚡
